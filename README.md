@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="koi/koi.gif" width="256" alt="My koi, drawn nightly from my GitHub activity" />
-  <img src="koi2/koi.gif" width="256" alt="A second koi, gold" />
+  <img src="https://raw.githubusercontent.com/MuhammadFaizan-prog/MuhammadFaizan-prog/b8a4544c157b470302049120ee6462543a708132/koi/koi.gif" width="256" alt="My white koi swimming in a circle" />
+  <img src="https://raw.githubusercontent.com/MuhammadFaizan-prog/MuhammadFaizan-prog/b8a4544c157b470302049120ee6462543a708132/koi2/koi.gif" width="256" alt="My gold koi swimming in a circle" />
 </p>
 
 - 🔭 I'm currently working as **Software Engineer**
