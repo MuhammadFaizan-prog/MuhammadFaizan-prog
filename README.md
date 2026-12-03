@@ -19,6 +19,17 @@
 - 🗣️ Talk to my AI agent: [qualzo.app](https://qualzo.app/chat/cmt01ewgm00wgjqtgc8agi1cq)
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/muhammad-faizan-60518a290) · [muhammadfaizanali18@gmail.com](mailto:muhammadfaizanali18@gmail.com)
 
+### Open source
+
+- **AutoGPT** · Five merged frontend fixes for scheduling, partial downloads, and Windows tooling. [See the merged PRs](https://github.com/Significant-Gravitas/AutoGPT/pulls?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog).
+- **Rea** · Fixed a cancellation-test fixture that failed under underscored temporary paths. My [authored commit](https://github.com/morluto/rea/commit/f35b6a75b31fa36acde9ee6b86db4961a2b52211) landed through [PR #10568](https://github.com/morluto/rea/pull/10568).
+- **Rocket.Chat and AOSSIE Rein** · Reported and fixed a [duplicate AI catch-up prompt](https://github.com/RocketChat/EmbeddedChat/pull/1423) and [UTF-8 corruption across request chunks](https://github.com/AOSSIE-Org/Rein/pull/474).
+- **MCP Inspector** · Shared a [tested prototype](https://github.com/modelcontextprotocol/inspector/issues/2934#issuecomment-6803231890) for a schema-validation bug. The maintainer's fix landed in [PR #2969](https://github.com/modelcontextprotocol/inspector/pull/2969).
+
+**In review** · [MCP TypeScript SDK streaming tests](https://github.com/modelcontextprotocol/typescript-sdk/pull/3174) · [AOSSIE Skills frontmatter validation](https://github.com/AOSSIE-Org/Skills/pull/13) · [AOSSIE MCP-Template search](https://github.com/AOSSIE-Org/MCP-Template/pull/31)
+
+[Browse my merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog+-user%3AMuhammadFaizan-prog&type=pullrequests)
+
 ### Agentic AI
 
 <p align="left">
