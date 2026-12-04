@@ -21,7 +21,7 @@
 
 ### Open source
 
-**45 external PRs submitted** · **13 merged** · **8 issues resolved upstream**  
+**45 external PRs opened** · **13 merged** · **8 issues resolved upstream**  
 As of Dec 4, 2026. Of the 8 issues, 6 closed through my merged PRs and 2 through fixes adopted by maintainers.
 
 #### Selected merged work
