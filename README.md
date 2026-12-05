@@ -22,21 +22,20 @@
 ### Open source
 
 **13 merged PRs** · **8 issues resolved upstream** · **2 maintainer-adopted fixes**  
-As of Dec 4, 2026. Of the 8 issues, 6 closed through my merged PRs and 2 through fixes adopted by maintainers.
+Verified Dec 6, 2026. Of the 8 issues, 6 were resolved through my merged PRs and 2 through maintainer-adopted fixes.
 
 #### Selected merged work
 
-- **AutoGPT · 5 merged PRs.** Improved schedule selection and weekday summaries, surfaced incomplete downloads, and fixed lint and API-client formatting on Windows. [Five merged PRs](https://github.com/Significant-Gravitas/AutoGPT/pulls?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog)
-- **Meshery · 3 Kubernetes dashboard columns fixed.** Restored external IPs, disruption limits, and CronJob suspend status. In Shape Builder, custom scales such as 1.31× now show **Custom** instead of a blank selection. [Dashboard #23234](https://github.com/meshery/meshery/pull/23234) · [Shape Builder #242](https://github.com/meshery-extensions/shape-builder/pull/242)
-- **Rocket.Chat EmbeddedChat · 2 copies → 1 in the catch-up regression case.** Sent the conversation transcript once instead of duplicating recent messages in the summary request. [PR #1423](https://github.com/RocketChat/EmbeddedChat/pull/1423)
-- **AOSSIE Rein · Fixed UTF-8 corruption.** Preserved multibyte characters split across JSON request chunks without changing the 1 MB request limit. [PR #474](https://github.com/AOSSIE-Org/Rein/pull/474)
+- **AutoGPT · 5 merged PRs.** Fixed schedule selection and weekday summaries, surfaced incomplete downloads, and made lint and API-client formatting work on Windows. [Five merged PRs](https://github.com/Significant-Gravitas/AutoGPT/pulls?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog)
+- **Meshery · 4 merged PRs.** Restored values in three Kubernetes dashboard columns, fixed blank labels for custom scales, and corrected view-filter types and generated Python response models. [Dashboard](https://github.com/meshery/meshery/pull/23234) · [Shape Builder](https://github.com/meshery-extensions/shape-builder/pull/242) · [View filters](https://github.com/meshery/schemas/pull/1366) · [Python client](https://github.com/meshery/schemas/pull/1365)
+- **Rocket.Chat EmbeddedChat · Removed duplicate conversation context.** The catch-up summarizer now sends the transcript once instead of repeating recent messages in the same request. [PR #1423](https://github.com/RocketChat/EmbeddedChat/pull/1423)
+- **AOSSIE Rein · Fixed UTF-8 decoding across request chunks.** Preserved multibyte characters split across chunks without changing the 1 MB request limit. [PR #474](https://github.com/AOSSIE-Org/Rein/pull/474)
+- **Keploy · Fixed command parsing before sudo.** Matched the CLI parser’s handling of repeated and compact `-c` flags so Keploy bases its sudo decision on the command it actually runs. [PR #5241](https://github.com/keploy/keploy/pull/5241)
 
 #### Maintainer-adopted fixes
 
 - **Rea:** My [authored commit](https://github.com/morluto/rea/commit/f35b6a75b31fa36acde9ee6b86db4961a2b52211) fixed a cancellation-test fixture for temporary paths containing underscores and landed in [PR #10568](https://github.com/morluto/rea/pull/10568).
-- **MCP Inspector:** I shared a [tested schema-validation prototype](https://github.com/modelcontextprotocol/inspector/issues/2934#issuecomment-6803231890); the maintainer shipped the final fix in [PR #2969](https://github.com/modelcontextprotocol/inspector/pull/2969).
-
-**Selected open PRs:** [Rocket.Chat: OpenAPI `2XX` response schemas](https://github.com/RocketChat/MCPServerGenerator_GSoC2026/pull/34) · [AOSSIE Ogh: persist two Android streaming toggles, verified on an Android 14 emulator](https://github.com/AOSSIE-Org/Ogh/pull/39)
+- **MCP Inspector:** I shared a [tested schema-validation prototype](https://github.com/modelcontextprotocol/inspector/issues/2934#issuecomment-6803231890) for a bug where one schema’s compile-budget failure affected later schemas. The maintainer shipped the final fix in [PR #2969](https://github.com/modelcontextprotocol/inspector/pull/2969).
 
 [Browse my merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog+-user%3AMuhammadFaizan-prog&type=pullrequests)
 
