@@ -21,11 +21,12 @@
 
 ### Open source
 
-**13 merged PRs** · **8 issues resolved upstream** · **2 maintainer-adopted fixes**  
-Verified Dec 6, 2026. Of the 8 issues, 6 were resolved through my merged PRs and 2 through maintainer-adopted fixes.
+**14 merged PRs** · **9 issues resolved upstream** · **2 maintainer-adopted fixes**  
+Verified Dec 6, 2026. Of the 9 issues, 7 were resolved through my merged PRs and 2 through maintainer-adopted fixes.
 
 #### Selected merged work
 
+- **SolidJS · Fixed coordinated reveals.** With `order="together"`, ready content now waits for its loading siblings so all slots appear together. [PR #5342](https://github.com/solidjs/solid/pull/5342) · [Issue #5331](https://github.com/solidjs/solid/issues/5331)
 - **AutoGPT · 5 merged PRs.** Fixed schedule selection and weekday summaries, surfaced incomplete downloads, and made lint and API-client formatting work on Windows. [Five merged PRs](https://github.com/Significant-Gravitas/AutoGPT/pulls?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog)
 - **Meshery · 4 merged PRs.** Restored values in three Kubernetes dashboard columns, fixed blank labels for custom scales, and corrected view-filter types and generated Python response models. [Dashboard](https://github.com/meshery/meshery/pull/23234) · [Shape Builder](https://github.com/meshery-extensions/shape-builder/pull/242) · [View filters](https://github.com/meshery/schemas/pull/1366) · [Python client](https://github.com/meshery/schemas/pull/1365)
 - **Rocket.Chat EmbeddedChat · Removed duplicate conversation context.** The catch-up summarizer now sends the transcript once instead of repeating recent messages in the same request. [PR #1423](https://github.com/RocketChat/EmbeddedChat/pull/1423)
