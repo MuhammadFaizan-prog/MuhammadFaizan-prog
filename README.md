@@ -21,7 +21,7 @@
 
 ### Open source
 
-**19 merged upstream PRs** · **10 documented upstream issue resolutions** · **2 maintainer-adopted fixes**  
+**29 merged upstream PRs** · **10 documented upstream issue resolutions** · **2 maintainer-adopted fixes**  
 Verified Dec 12, 2026. Eight of the documented issues were resolved through my merged PRs and two through maintainer-adopted fixes.
 
 #### Selected merged work
