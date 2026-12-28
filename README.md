@@ -19,25 +19,40 @@
 - 🗣️ Talk to my AI agent: [qualzo.app](https://qualzo.app/chat/cmt01ewgm00wgjqtgc8agi1cq)
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/muhammad-faizan-60518a290) · [muhammadfaizanali18@gmail.com](mailto:muhammadfaizanali18@gmail.com)
 
-### Open source
+## 🌍 Open Source Contributions
 
-**29 merged PRs across 13 public upstream repositories.** I contribute bug fixes and regression tests for frontend tooling, AI workflows, and Kubernetes tooling.
+**33 merged upstream PRs · 15 repositories · 2 additional maintainer-adopted fixes**
 
-#### Selected merged work
+I contribute to open-source projects across agentic AI, developer tooling, frontend frameworks, cloud-native infrastructure, and software reliability. My contributions focus on reproducible bug fixes, regression testing, cross-platform compatibility, and maintainable improvements.
 
-- **AutoGPT · 13 merged PRs.** Added per-node execution status, made skipped schedule runs visible, fixed chat history across tabs, and prevented stale reads from restoring withdrawn Marketplace listings. [Merged PRs](https://github.com/Significant-Gravitas/AutoGPT/pulls?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog)
-- **Meshery ecosystem · 5 merged PRs.** Extended Kubernetes Secret redaction in MeshSync, restored missing dashboard values, fixed custom-scale labels and view-filter types, and corrected generated Python response models. [MeshSync #619](https://github.com/meshery/meshsync/pull/619) · [Dashboard #23234](https://github.com/meshery/meshery/pull/23234) · [Shape Builder #242](https://github.com/meshery-extensions/shape-builder/pull/242) · [View filters #1366](https://github.com/meshery/schemas/pull/1366) · [Python client #1365](https://github.com/meshery/schemas/pull/1365)
-- **AOSSIE Rein · 3 merged PRs.** Fixed cleanup after failed Wayland portal requests, preserved UTF-8 characters split across request chunks, and corrected the documented Node.js requirement. [Wayland #549](https://github.com/AOSSIE-Org/Rein/pull/549) · [UTF-8 #474](https://github.com/AOSSIE-Org/Rein/pull/474) · [Node.js docs #562](https://github.com/AOSSIE-Org/Rein/pull/562)
-- **Bokeh · 2 merged PRs.** Fixed duplicate text in SVG exports. Also made sure removing a RangeTool clears its selection overlay and adding or removing tools keeps the toolbar in its panel. [SVG export #16010](https://github.com/bokeh/bokeh/pull/16010) · [RangeTool #16011](https://github.com/bokeh/bokeh/pull/16011)
-- **SolidJS · 1 merged PR.** Coordinated Suspense reveals. With `order="together"`, ready content now waits for loading siblings so all slots appear together. [PR #5342](https://github.com/solidjs/solid/pull/5342)
-- **Biome · 1 merged PR.** Fixed a lint false positive. The rule now skips `innerText` method calls while still flagging DOM property access. [PR #13652](https://github.com/biomejs/biome/pull/13652)
+### Selected merged contributions
 
-#### Maintainer-adopted work
+| Project | Contributions | Highlights |
+|---|---:|---|
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 13 | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
+| [Meshery ecosystem](https://github.com/meshery) | 6 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
+| [AOSSIE Rein](https://github.com/AOSSIE-Org/Rein) | 3 | Improved Wayland cleanup, HTTP request parsing, and Node.js setup documentation. |
+| [Proofline](https://github.com/prooflinedev/session-recorder-chrome-extension) | 3 | Implemented standalone Markdown exports, recording search, and annotation deep links. |
+| [Bokeh](https://github.com/bokeh/bokeh) | 2 | Fixed duplicate SVG text rendering and RangeTool overlay cleanup. |
+| [SolidJS](https://github.com/solidjs/solid/pull/5342) | 1 | Fixed coordinated asynchronous content reveals. |
+| [Biome](https://github.com/biomejs/biome/pull/13652) | 1 | Resolved an `innerText` lint false positive. |
+| [Rocket.Chat](https://github.com/RocketChat/EmbeddedChat/pull/1423) | 1 | Eliminated duplicated conversation context in AI summarization. |
+| [Keploy](https://github.com/keploy/keploy/pull/5241) | 1 | Corrected command-line argument parsing before privilege escalation. |
+| [Zulip MCP](https://github.com/windborne/zulipmcp/pull/12) | 1 | Fixed Markdown parsing for indented code blocks. |
+| [assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/10469) | 1 | Added community adapter documentation. |
 
-- **Rea:** My [commit](https://github.com/morluto/rea/commit/f35b6a75b31fa36acde9ee6b86db4961a2b52211) fixed a cancellation-test fixture for temporary paths containing underscores and landed in [PR #10568](https://github.com/morluto/rea/pull/10568).
-- **MCP Inspector:** I shared a [tested prototype](https://github.com/modelcontextprotocol/inspector/issues/2934#issuecomment-6803231890) to isolate schema-validation failures. The maintainer shipped the final fix in [PR #2969](https://github.com/modelcontextprotocol/inspector/pull/2969).
+### Maintainer-adopted fixes
 
-[Browse all my merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMuhammadFaizan-prog+is%3Apublic+-user%3AMuhammadFaizan-prog&type=pullrequests)
+- **Rea:** Improved cancellation-test reliability. [Merged implementation](https://github.com/morluto/rea/pull/10568)
+- **MCP Inspector:** Contributed a tested schema-validation approach that informed the [maintainer's final fix](https://github.com/modelcontextprotocol/inspector/pull/2969).
+
+### Contribution milestone
+
+**33 / 100 merged upstream PRs**
+
+[View all merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AMuhammadFaizan-prog+-user%3AMuhammadFaizan-prog&type=pullrequests)
+
+*Verified December 29, 2026. Maintainer-adopted fixes are counted separately.*
 
 ### Agentic AI
 
