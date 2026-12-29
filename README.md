@@ -46,10 +46,6 @@ I contribute to open-source projects across agentic AI, developer tooling, front
 - **Rea:** Improved cancellation-test reliability. [Merged implementation](https://github.com/morluto/rea/pull/10568)
 - **MCP Inspector:** Contributed a tested schema-validation approach that informed the [maintainer's final fix](https://github.com/modelcontextprotocol/inspector/pull/2969).
 
-### Contribution milestone
-
-**36 / 100 merged upstream PRs**
-
 [View all merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AMuhammadFaizan-prog+-user%3AMuhammadFaizan-prog&type=pullrequests)
 
 *Verified December 29, 2026. Maintainer-adopted fixes are counted separately.*
