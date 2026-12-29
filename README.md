@@ -21,7 +21,7 @@
 
 ## 🌍 Open Source Contributions
 
-**33 merged upstream PRs · 15 repositories · 2 additional maintainer-adopted fixes**
+**36 merged upstream PRs · 15 repositories · 2 additional maintainer-adopted fixes**
 
 I contribute to open-source projects across agentic AI, developer tooling, frontend frameworks, cloud-native infrastructure, and software reliability. My contributions focus on reproducible bug fixes, regression testing, cross-platform compatibility, and maintainable improvements.
 
@@ -29,7 +29,7 @@ I contribute to open-source projects across agentic AI, developer tooling, front
 
 | Project | Contributions | Highlights |
 |---|---:|---|
-| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 13 | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 16 | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
 | [Meshery ecosystem](https://github.com/meshery) | 6 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
 | [AOSSIE Rein](https://github.com/AOSSIE-Org/Rein) | 3 | Improved Wayland cleanup, HTTP request parsing, and Node.js setup documentation. |
 | [Proofline](https://github.com/prooflinedev/session-recorder-chrome-extension) | 3 | Implemented standalone Markdown exports, recording search, and annotation deep links. |
@@ -48,7 +48,7 @@ I contribute to open-source projects across agentic AI, developer tooling, front
 
 ### Contribution milestone
 
-**33 / 100 merged upstream PRs**
+**36 / 100 merged upstream PRs**
 
 [View all merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AMuhammadFaizan-prog+-user%3AMuhammadFaizan-prog&type=pullrequests)
 
