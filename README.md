@@ -11,7 +11,7 @@
   <img src="https://raw.githubusercontent.com/MuhammadFaizan-prog/MuhammadFaizan-prog/b8a4544c157b470302049120ee6462543a708132/koi2/koi.gif" width="256" alt="My gold koi swimming in a circle" />
 </p>
 
-- 🔭 I'm currently working as **Software Engineer**
+- 🎓 **BSCS student** at University of Education, Lahore, building agentic AI and full-stack apps
 - 🤖 Building **agentic AI** that takes action: LangGraph, RAG, MCP, tool calling and voice
 - 🚓 Built the **AI Driving Test System for Punjab Police**, showcased at Punjab Transport Expo 2025: [YouTube](https://www.youtube.com/watch?v=yJV395NlWko)
 - 🌍 Shipped **15+ production apps** for clients in Pakistan, the US, the UK and Israel
