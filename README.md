@@ -21,7 +21,7 @@
 
 ## 🌍 Open Source Contributions
 
-**44 merged upstream PRs · 15 repositories · 2 additional maintainer-adopted fixes**
+**45 merged upstream PRs · 16 repositories · 2 additional maintainer-adopted fixes**
 
 I contribute to open-source projects across agentic AI, developer tooling, frontend frameworks, cloud-native infrastructure, and software reliability. My contributions focus on reproducible bug fixes, regression testing, cross-platform compatibility, and maintainable improvements.
 
@@ -30,7 +30,7 @@ I contribute to open-source projects across agentic AI, developer tooling, front
 | Project | Contributions | Highlights |
 |---|---:|---|
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 20 | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
-| [Meshery ecosystem](https://github.com/meshery) | 10 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
+| [Meshery ecosystem](https://github.com/meshery) | 11 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
 | [AOSSIE Rein](https://github.com/AOSSIE-Org/Rein) | 3 | Improved Wayland cleanup, HTTP request parsing, and Node.js setup documentation. |
 | [Proofline](https://github.com/prooflinedev/session-recorder-chrome-extension) | 3 | Implemented standalone Markdown exports, recording search, and annotation deep links. |
 | [Bokeh](https://github.com/bokeh/bokeh) | 2 | Fixed duplicate SVG text rendering and RangeTool overlay cleanup. |
