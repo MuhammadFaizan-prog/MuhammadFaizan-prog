@@ -21,16 +21,16 @@
 
 ## 🌍 Open Source Contributions
 
-**41 upstream PRs (38 merged · 3 in merge queue) · 15 repositories · 2 additional maintainer-adopted fixes**
+**42 merged upstream PRs · 15 repositories · 2 additional maintainer-adopted fixes**
 
 I contribute to open-source projects across agentic AI, developer tooling, frontend frameworks, cloud-native infrastructure, and software reliability. My contributions focus on reproducible bug fixes, regression testing, cross-platform compatibility, and maintainable improvements.
 
-### Selected upstream contributions
+### Selected merged contributions
 
 | Project | Contributions | Highlights |
 |---|---:|---|
-| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 19 (16 merged, 3 queued) | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
-| [Meshery ecosystem](https://github.com/meshery) | 8 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 19 | Fixed agent execution, scheduling, marketplace state, connector handling, and Windows development workflows. |
+| [Meshery ecosystem](https://github.com/meshery) | 9 | Fixed Kubernetes dashboard rendering, SDK schemas, CLI argument parsing, and sensitive configuration redaction. |
 | [AOSSIE Rein](https://github.com/AOSSIE-Org/Rein) | 3 | Improved Wayland cleanup, HTTP request parsing, and Node.js setup documentation. |
 | [Proofline](https://github.com/prooflinedev/session-recorder-chrome-extension) | 3 | Implemented standalone Markdown exports, recording search, and annotation deep links. |
 | [Bokeh](https://github.com/bokeh/bokeh) | 2 | Fixed duplicate SVG text rendering and RangeTool overlay cleanup. |
