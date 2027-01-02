@@ -21,7 +21,7 @@
 
 ## 🌍 Open Source Contributions
 
-**56 merged upstream PRs · 18 repositories · 3 additional maintainer-adopted contributions**
+**57 merged upstream PRs · 18 repositories · 3 additional maintainer-adopted contributions**
 
 I contribute to open-source projects across agentic AI, developer tooling, frontend frameworks, cloud-native infrastructure, and software reliability. My contributions focus on reproducible bug fixes, regression testing, cross-platform compatibility, and maintainable improvements.
 
@@ -30,7 +30,7 @@ I contribute to open-source projects across agentic AI, developer tooling, front
 | Project | Contributions | Highlights |
 |---|---:|---|
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 24 | Fixed agent execution, paused schedules, Marketplace consistency, [GitHub pagination](https://github.com/Significant-Gravitas/AutoGPT/pull/18745), Local PC context, [HTTP timeout diagnostics](https://github.com/Significant-Gravitas/AutoGPT/pull/19004), and Windows workflows. |
-| [Meshery ecosystem](https://github.com/meshery) | 18 | Fixed Kubernetes dashboards and configuration, SDK schemas, CLI parsing, [MCP topology](https://github.com/meshery-extensions/meshery-mcp-server/pull/173), secret redaction, [QA report publishing](https://github.com/meshery/meshery/pull/27767), adapter E2E tests, and ShapeBuilder geometry. |
+| [Meshery ecosystem](https://github.com/meshery) | 19 | Fixed Kubernetes dashboards and configuration, SDK schemas, [CLI workspace lookup](https://github.com/meshery-extensions/mesheryctl-axi/pull/153), CLI parsing, [MCP topology](https://github.com/meshery-extensions/meshery-mcp-server/pull/173), secret redaction, [QA report publishing](https://github.com/meshery/meshery/pull/27767), adapter E2E tests, and ShapeBuilder geometry. |
 | [AOSSIE Rein](https://github.com/AOSSIE-Org/Rein) | 3 | Improved Wayland cleanup, HTTP request parsing, and Node.js setup documentation. |
 | [Proofline](https://github.com/prooflinedev/session-recorder-chrome-extension) | 3 | Implemented standalone Markdown exports, recording search, and annotation deep links. |
 | [Bokeh](https://github.com/bokeh/bokeh) | 2 | Fixed duplicate SVG text rendering and RangeTool overlay cleanup. |
